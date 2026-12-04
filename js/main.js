@@ -242,13 +242,15 @@
   if (!boxes.length) return;
   var PT = { ui: {}, s: {} };
   try { PT = JSON.parse(document.getElementById("pano-t").textContent); } catch (e) {}
-  // Vyernas namn i 3DVista-projektet (svenska, används bara som adress).
+  // Vyernas namn i 3DVista-projekten (svenska, används bara som adress). 22d-25d finns bara i festlokalens rundtur /360-fest/.
   var NAME = {
     "01": "Infarten", "02": "Vägen till receptionen", "03": "Receptionen", "04": "Minigolfen", "05": "Trädäcket vid rummen",
     "06": "Rum 6", "07": "Rum 6 · Badrummet", "08": "Rum 6 · Loftet", "09": "Rum 7", "10": "Rum 7 · Badrummet", "11": "Rum 7 · Loftet",
     "12": "Rum 9", "13": "Rum 9 · Badrummet", "14": "Rum 9 · Loftet", "15": "Rum 10", "16": "Rum 10 · Badrummet", "17": "Rum 10 · Loftet",
     "18": "Kontorsbyggnaden", "22": "Festlokalens terrass", "23": "Festlokalens bar", "24": "Festlokalens lounge", "25": "Festlokalens matsal",
-    "26": "Festlokalens stora sal", "26d": "Stora salen, dukad (illustration)", "27": "Vid gästköket", "28": "Gästkök, wc och dusch", "29": "Gästköket"
+    "26": "Festlokalens stora sal", "26d": "Stora salen, dukad (illustration)",
+    "22d": "Terrassen under fest (illustration)", "23d": "Baren, välkomstdrink (illustration)",
+    "24d": "Loungen, buffé och kaffe (illustration)", "25d": "Matsalen, dukad (illustration)", "27": "Vid gästköket", "28": "Gästkök, wc och dusch", "29": "Gästköket"
   };
   var active = null;
   function txt(id) { return PT.s[id] || [id, ""]; }

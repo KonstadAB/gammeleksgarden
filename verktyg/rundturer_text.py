@@ -365,6 +365,90 @@ SCENES["26d"] = (
       "La sala apparecchiata digitalmente per una cena, come potrebbe essere alla vostra festa."),
 )
 
+# Festlokalens egen rundtur (/360-fest/, 2026-12-04): alla fem rummen dukade med AI. Märks alltid som illustration.
+SCENES["22d"] = (
+    L("Terrassen under fest (illustration)", "Terrace during a party (illustration)", "Terrassen under en fest (illustration)",
+      "Terrassen under en fest (illustrasjon)", "Terassi juhlien aikana (kuvitus)", "Terrasse während einer Feier (Illustration)",
+      "Terras tijdens een feest (illustratie)", "La terrasse pendant une fête (illustration)", "La terraza durante una fiesta (ilustración)",
+      "La terrazza durante una festa (illustrazione)"),
+    L("Så kan terrassen se ut en sommarkväll, med band på scenen och gäster vid borden.",
+      "How the terrace could look on a summer evening, with a band on the stage and guests at the tables.",
+      "Sådan kan terrassen se ud en sommeraften, med band på scenen og gæster ved bordene.",
+      "Slik kan terrassen se ut en sommerkveld, med band på scenen og gjester ved bordene.",
+      "Tältä terassi voi näyttää kesäiltana, kun lavalla soittaa bändi ja vieraat istuvat pöydissä.",
+      "So kann die Terrasse an einem Sommerabend aussehen, mit Band auf der Bühne und Gästen an den Tischen.",
+      "Zo kan het terras eruitzien op een zomeravond, met een band op het podium en gasten aan tafel.",
+      "Voici à quoi peut ressembler la terrasse un soir d'été, avec un groupe sur scène et des invités aux tables.",
+      "Así puede verse la terraza una tarde de verano, con un grupo en el escenario e invitados en las mesas.",
+      "Ecco come può essere la terrazza in una sera d'estate, con una band sul palco e gli ospiti ai tavoli."),
+)
+SCENES["23d"] = (
+    L("Baren, välkomstdrink (illustration)", "Bar with welcome drinks (illustration)", "Baren med velkomstdrink (illustration)",
+      "Baren med velkomstdrink (illustrasjon)", "Baari ja tervetuliaisjuomat (kuvitus)", "Bar mit Begrüßungsgetränk (Illustration)",
+      "Bar met welkomstdrankje (illustratie)", "Le bar avec l'apéritif d'accueil (illustration)", "El bar con cóctel de bienvenida (ilustración)",
+      "Il bar con il drink di benvenuto (illustrazione)"),
+    L("Baren med välkomstdrink och dryckesbord, så som det kan se ut när gästerna kommer.",
+      "The bar with welcome drinks and a drinks table, as it could look when the guests arrive.",
+      "Baren med velkomstdrink og drikkebord, sådan som det kan se ud, når gæsterne kommer.",
+      "Baren med velkomstdrink og drikkebord, slik det kan se ut når gjestene kommer.",
+      "Baari tervetuliaisjuomineen ja juomapöytineen, sellaisena kuin se voi näyttää vieraiden saapuessa.",
+      "Die Bar mit Begrüßungsgetränk und Getränketisch, so wie es aussehen kann, wenn die Gäste ankommen.",
+      "De bar met welkomstdrankje en drankentafel, zoals het eruit kan zien als de gasten binnenkomen.",
+      "Le bar avec l'apéritif d'accueil et une table de boissons, tel qu'il peut être à l'arrivée des invités.",
+      "El bar con cóctel de bienvenida y mesa de bebidas, tal como puede verse cuando llegan los invitados.",
+      "Il bar con il drink di benvenuto e il tavolo delle bevande, come può essere all'arrivo degli ospiti."),
+)
+SCENES["24d"] = (
+    L("Loungen, buffé och kaffe (illustration)", "Lounge with buffet and coffee (illustration)", "Loungen med buffet og kaffe (illustration)",
+      "Loungen med buffet og kaffe (illustrasjon)", "Lounge, noutopöytä ja kahvi (kuvitus)", "Lounge mit Buffet und Kaffee (Illustration)",
+      "Lounge met buffet en koffie (illustratie)", "Le salon avec buffet et café (illustration)", "El salón con bufé y café (ilustración)",
+      "La lounge con buffet e caffè (illustrazione)"),
+    L("Loungen med buffé, kaffe och dessert, så som den kan se ut på er fest.",
+      "The lounge with a buffet, coffee and dessert, as it could look at your party.",
+      "Loungen med buffet, kaffe og dessert, sådan som den kan se ud til jeres fest.",
+      "Loungen med buffet, kaffe og dessert, slik den kan se ut på festen deres.",
+      "Lounge noutopöydän, kahvin ja jälkiruoan kanssa, sellaisena kuin se voi näyttää juhlissanne.",
+      "Die Lounge mit Buffet, Kaffee und Dessert, so wie sie bei eurer Feier aussehen kann.",
+      "De lounge met buffet, koffie en dessert, zoals hij er op jullie feest uit kan zien.",
+      "Le salon avec buffet, café et dessert, tel qu'il pourrait être lors de votre fête.",
+      "El salón con bufé, café y postre, tal como podría verse en vuestra fiesta.",
+      "La lounge con buffet, caffè e dolci, come potrebbe essere alla vostra festa."),
+)
+SCENES["25d"] = (
+    L("Matsalen, dukad (illustration)", "Dining room, set for dinner (illustration)", "Spisesalen, dækket op (illustration)",
+      "Spisesalen, dekket (illustrasjon)", "Ruokasali katettuna (kuvitus)", "Speisesaal, eingedeckt (Illustration)",
+      "Eetzaal, gedekt (illustratie)", "Salle à manger dressée (illustration)", "Comedor preparado (ilustración)",
+      "Sala da pranzo apparecchiata (illustrazione)"),
+    L("Matsalen dukad för middag, så som den kan se ut på er fest.",
+      "The dining room set for dinner, as it could look at your party.",
+      "Spisesalen dækket op til middag, sådan som den kan se ud til jeres fest.",
+      "Spisesalen dekket til middag, slik den kan se ut på festen deres.",
+      "Ruokasali katettuna illalliselle, sellaisena kuin se voi näyttää juhlissanne.",
+      "Der Speisesaal für ein Essen eingedeckt, so wie er bei eurer Feier aussehen kann.",
+      "De eetzaal gedekt voor een diner, zoals hij er op jullie feest uit kan zien.",
+      "La salle à manger dressée pour un dîner, telle qu'elle pourrait être lors de votre fête.",
+      "El comedor preparado para una cena, tal como podría verse en vuestra fiesta.",
+      "La sala da pranzo apparecchiata per una cena, come potrebbe essere alla vostra festa."),
+)
+# Korta knappar under festlokalens rundtur
+FEST_CHIP = {
+    "22d": L("Terrassen", "Terrace", "Terrassen", "Terrassen", "Terassi", "Terrasse", "Terras", "Terrasse", "Terraza", "Terrazza"),
+    "23d": L("Baren", "Bar", "Baren", "Baren", "Baari", "Bar", "Bar", "Bar", "Bar", "Bar"),
+    "24d": L("Loungen", "Lounge", "Loungen", "Loungen", "Lounge", "Lounge", "Lounge", "Salon", "Salón", "Lounge"),
+    "25d": L("Matsalen", "Dining room", "Spisesalen", "Spisesalen", "Ruokasali", "Speisesaal", "Eetzaal", "Salle à manger", "Comedor", "Sala da pranzo"),
+    "26d": L("Stora salen", "Main hall", "Den store sal", "Den store salen", "Iso sali", "Großer Saal", "Grote zaal", "Grande salle", "Sala grande", "Salone"),
+}
+FEST_SWITCH = L("Skylten i golvet växlar mellan dukat och odukat, och du tittar åt samma håll.",
+                "The sign on the floor switches between set and unset, and you keep looking the same way.",
+                "Skiltet i gulvet skifter mellem dækket og ikke dækket, og du kigger samme vej.",
+                "Skiltet i gulvet bytter mellom dekket og udekket, og du ser samme vei.",
+                "Lattian kyltti vaihtaa katetun ja kattamattoman välillä, ja katse pysyy samaan suuntaan.",
+                "Das Schild am Boden wechselt zwischen eingedeckt und leer, und du schaust weiter in dieselbe Richtung.",
+                "Het bordje op de vloer wisselt tussen gedekt en leeg, en je blijft dezelfde kant op kijken.",
+                "Le panneau au sol bascule entre la version dressée et la salle vide, sans changer de direction.",
+                "El cartel del suelo cambia entre preparado y sin preparar, y sigues mirando hacia el mismo lado.",
+                "Il cartello sul pavimento passa da allestito a vuoto, e continui a guardare nella stessa direzione.")
+
 DUKAT_H2 = L("Exempel på dukning", "Table setting examples", "Eksempler på borddækning", "Eksempler på borddekking", "Esimerkkejä kattauksista",
              "Beispiele für Eindeckungen", "Voorbeelden van gedekte tafels", "Exemples de mise en place", "Ejemplos de montaje", "Esempi di allestimento")
 DUKAT_NOTE = L("Illustrationer: våra egna foton av lokalen, digitalt dukade för att visa hur det kan se ut. Ni dukar och pyntar själva eller med catering.",
