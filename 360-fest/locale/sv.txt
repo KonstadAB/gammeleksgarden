@@ -1,0 +1,22 @@
+#: locale=sv
+
+## Media
+
+### Title
+panorama_AFAA2526_7AE5_5D6F_E9A1_576ED7125493.label = Baren, välkomstdrink (illustration)
+panorama_0899DD47_18B9_5888_4184_77BBB606F5FA.label = Festlokalens bar
+panorama_089972A2_18B9_2988_41A7_A57EDBC9D270.label = Festlokalens lounge
+panorama_089967DC_18B9_37B8_41B6_F379214B003D.label = Festlokalens matsal
+panorama_08990D59_18B9_38B8_41AC_CA262625818E.label = Festlokalens stora sal
+panorama_08991797_18B9_5788_41AC_F0A1F48A3AFF.label = Festlokalens terrass
+panorama_965448E8_CE18_C637_3330_FDDA63D84179.label = Loungen, buffé och kaffe (illustration)
+panorama_76C856CE_4928_6696_9921_080A50814755.label = Matsalen, dukad (illustration)
+panorama_3B7E1118_4EEA_3B71_6AD4_93C3CE3647FE.label = Stora salen, dukad (illustration)
+panorama_DBDBAD29_2CC8_810D_F60E_F5AB9E5575CC.label = Terrassen under fest (illustration)
+
+## Tour
+
+### Description
+
+### Title
+tour.name = GEG Hotel – Festlokalen

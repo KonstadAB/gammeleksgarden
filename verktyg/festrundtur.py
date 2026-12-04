@@ -29,14 +29,15 @@ def patch_tour():
     f = os.path.join(ROOT, "360-fest", "index.htm")
     if not os.path.exists(f):
         return
-    s = open(f, encoding="utf-8", newline="").read()
+    s = open(f, encoding="utf-8").read()
     t = s
     if 'name="robots"' not in t:
         t = t.replace("<title>", '<meta name="robots" content="noindex">\n    <title>', 1)
     t = re.sub(r'<meta name="description" content="[^"]*"/>', '<meta name="description" content="360° rundtur i festlokalen på Gammeleksgården i Härslöv"/>', t)
+    t = re.sub(r"<title>[^<]*</title>", "<title>Gammeleksgården – festlokalen</title>", t, count=1)
     t = t.replace("Loading virtual tour. Please wait...", "360°")
     if t != s:
-        open(f, "w", encoding="utf-8", newline="").write(t)
+        open(f, "w", encoding="utf-8").write(t)
 
 
 def viewer(lang, rel, key, first):
