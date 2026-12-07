@@ -242,7 +242,7 @@
   if (!boxes.length) return;
   var PT = { ui: {}, s: {} };
   try { PT = JSON.parse(document.getElementById("pano-t").textContent); } catch (e) {}
-  // Vyernas namn i 3DVista-projekten (svenska, används bara som adress). 22d-25d finns bara i festlokalens rundtur /360-fest/.
+  // Vyernas namn i 3DVista-projekten (svenska, används bara som adress). 22d-25d (fest/dukat) finns i både /360/ och /360-fest/.
   var NAME = {
     "01": "Infarten", "02": "Vägen till receptionen", "03": "Receptionen", "04": "Minigolfen", "05": "Trädäcket vid rummen",
     "06": "Rum 6", "07": "Rum 6 · Badrummet", "08": "Rum 6 · Loftet", "09": "Rum 7", "10": "Rum 7 · Badrummet", "11": "Rum 7 · Loftet",

@@ -3,6 +3,7 @@
 ## Media
 
 ### Title
+panorama_79CE7A74_0D51_EBF8_E19C_4375AFC7EA85.label = Baren, välkomstdrink (illustration)
 panorama_0899DD47_18B9_5888_4184_77BBB606F5FA.label = Festlokalens bar
 panorama_089972A2_18B9_2988_41A7_A57EDBC9D270.label = Festlokalens lounge
 panorama_089967DC_18B9_37B8_41B6_F379214B003D.label = Festlokalens matsal
@@ -12,6 +13,8 @@ panorama_08992888_18BA_D998_41AF_575E61934669.label = Gästkök, wc och dusch
 panorama_08990DF6_18BA_DB88_41B7_C76F4F740F0D.label = Gästköket
 panorama_09D7AA7C_18B9_5978_41AB_71ED8947F6E9.label = Infarten
 panorama_0899D1C0_18B9_6B88_41B3_F51EC2BD6432.label = Kontorsbyggnaden
+panorama_C43DE069_7C3E_56D8_9B37_61FB84B52FAB.label = Loungen, buffé och kaffe (illustration)
+panorama_59E10651_AA18_EF91_502F_C58000088045.label = Matsalen, dukad (illustration)
 panorama_0899E687_18B9_2988_41A0_C7E8EAE9A013.label = Minigolfen
 panorama_0898A119_18B9_28B8_4166_A50FFD2A7BDF.label = Receptionen
 panorama_0899B201_18B9_2888_41B7_1F174021021F.label = Rum 10
@@ -27,6 +30,7 @@ panorama_0899F242_18B9_2888_41B2_D01444DAF0E8.label = Rum 9
 panorama_0899877C_18B9_3778_41A8_06C40882AA63.label = Rum 9 · Badrummet
 panorama_08996CC5_18B9_3988_41B1_8F84BCDE6812.label = Rum 9 · Loftet
 panorama_3B7E1118_4EEA_3B71_6AD4_93C3CE3647FE.label = Stora salen, dukad (illustration)
+panorama_8B73388C_078F_404F_5697_6D2DD1FFF987.label = Terrassen under fest (illustration)
 panorama_0898ACBF_18B9_D9F8_418E_CA9EEA00ECBC.label = Trädäcket vid rummen
 panorama_089902B6_18B9_2988_41A5_42EA2F8F6E23.label = Vid gästköket
 panorama_089C4B24_18B9_3888_419D_2A0E2A70E2FD.label = Vägen till receptionen
